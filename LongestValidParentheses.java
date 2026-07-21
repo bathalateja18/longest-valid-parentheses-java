@@ -1,9 +1,7 @@
-package demo;
 
 import java.util.*;
 public class LongestValidParentheses {
 
-	
 public static int getLongestValidParentheses(String s) {
 /*    
  * 		  Time Complexity : O(N) 
